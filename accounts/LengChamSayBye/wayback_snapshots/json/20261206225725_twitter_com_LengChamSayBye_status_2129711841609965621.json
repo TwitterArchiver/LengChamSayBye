@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868562193484251136",
+    "conversation_id": "2129711841609965621",
+    "created_at": "2026-12-06T22:57:25.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T23:57:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129711841609965621"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2060377000611627008",
+          "start": 3,
+          "username": "nn7ych"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129711841609965621",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2340
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126176255305290104",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nn7ych: БЛЯДЬ, ЧТО ПРОИСХОДИТ В КИТАЙСКОМ ТВИТТЕРЕ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868562193484251136",
+        "conversation_id": "2129711841609965621",
+        "created_at": "2026-12-06T22:57:25.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T23:57:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129711841609965621"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2060377000611627008",
+              "start": 3,
+              "username": "nn7ych"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129711841609965621",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2340
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126176255305290104",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nn7ych: БЛЯДЬ, ЧТО ПРОИСХОДИТ В КИТАЙСКОМ ТВИТТЕРЕ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060377000611627008",
+        "conversation_id": "2126176255305290104",
+        "created_at": "2026-11-27T04:48:16.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:48:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126176255305290104"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mizukami_fs/st…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/mizukami_fs/status/2125886701906124945",
+              "start": 43,
+              "url": "https://t.co/K3w4cbr3KP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126176255305290104",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2432,
+          "impression_count": 1076366,
+          "like_count": 26925,
+          "quote_count": 73,
+          "reply_count": 560,
+          "retweet_count": 2340
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125886701906124945",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "БЛЯДЬ, ЧТО ПРОИСХОДИТ В КИТАЙСКОМ ТВИТТЕРЕ https://t.co/K3w4cbr3KP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-16T07:42:05.000Z",
+        "description": "你们都是很可爱的乖宝宝  我也是💭\n黄推建政账号一律拒fo  \n05 |欧德尔 |不摄政 |不涉黄 |#病み垢 |严重精神焦虑",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 51,
+                "tag": "病み垢"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huozhehaoleiya",
+                "end": 23,
+                "expanded_url": "https://ngl.link/huozhehaoleiya",
+                "start": 0,
+                "url": "https://t.co/FF5OXzQeSW"
+              }
+            ]
+          }
+        },
+        "id": "1868562193484251136",
+        "is_identity_verified": false,
+        "location": "地府",
+        "most_recent_tweet_id": "2129711841609965621",
+        "name": "淩晨說晚安^",
+        "pinned_tweet_id": "2069502957314576634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868562193484251136/1770353080",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044662107904659456/-Qd1LT8I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 469,
+          "following_count": 185,
+          "like_count": 6377,
+          "listed_count": 0,
+          "media_count": 996,
+          "tweet_count": 5388
+        },
+        "url": "https://t.co/FF5OXzQeSW",
+        "username": "LengChamSayBye",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T15:07:05.000Z",
+        "description": "ウミちゃんです、へへ。she/her, ru/en/jp\nУми. одинока, закрыта. 14 y.o. из рашки, против путина, родилась в Обнинске. поддержка: 2204120144941826. progressive liberal",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "umi-kujou.ru",
+                "end": 23,
+                "expanded_url": "http://umi-kujou.ru",
+                "start": 0,
+                "url": "https://t.co/ec4ZP40g47"
+              }
+            ]
+          }
+        },
+        "id": "2060377000611627008",
+        "is_identity_verified": false,
+        "location": "Обнинск, Россия",
+        "most_recent_tweet_id": "2129569718814064672",
+        "name": "ntych?*/ゼタ🏳️‍⚧️",
+        "pinned_tweet_id": "2122999173263802692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060377000611627008/1789302481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098620216573861892/ZFVvsHEj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 338,
+          "like_count": 4740,
+          "listed_count": 5,
+          "media_count": 101,
+          "tweet_count": 1734
+        },
+        "url": "https://t.co/ec4ZP40g47",
+        "username": "nn7ych",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2130382006169329664"
+      ]
+    },
+    "author_id": "1868562193484251136",
+    "conversation_id": "2129708051154547180",
+    "created_at": "2026-12-08T19:20:29.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T20:20:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130382020933267928"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1833795907470704640",
+          "start": 0,
+          "username": "lynn_m57596"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NW3o2yrkVs",
+          "end": 42,
+          "expanded_url": "https://x.com/LengChamSayBye/status/2130382020933267928/photo/1",
+          "media_key": "16_2130382006169329664",
+          "start": 19,
+          "url": "https://t.co/NW3o2yrkVs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130382020933267928",
+    "in_reply_to_user_id": "1833795907470704640",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2130382006169329664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130353760635621685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lynn_m57596 宝宝呀~~ https://t.co/NW3o2yrkVs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 176,
+        "media_key": "16_2130382006169329664",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZCjJbmbYAA5Jl9.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZCjJbmbYAA5Jl9.mp4"
+          }
+        ],
+        "width": 164
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130382006169329664"
+          ]
+        },
+        "author_id": "1868562193484251136",
+        "conversation_id": "2129708051154547180",
+        "created_at": "2026-12-08T19:20:29.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130382020933267928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1833795907470704640",
+              "start": 0,
+              "username": "lynn_m57596"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NW3o2yrkVs",
+              "end": 42,
+              "expanded_url": "https://x.com/LengChamSayBye/status/2130382020933267928/photo/1",
+              "media_key": "16_2130382006169329664",
+              "start": 19,
+              "url": "https://t.co/NW3o2yrkVs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130382020933267928",
+        "in_reply_to_user_id": "1833795907470704640",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130382006169329664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130353760635621685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lynn_m57596 宝宝呀~~ https://t.co/NW3o2yrkVs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1833795907470704640",
+        "conversation_id": "2129708051154547180",
+        "created_at": "2026-12-08T17:28:11.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:28:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130353760635621685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1868562193484251136",
+              "start": 0,
+              "username": "LengChamSayBye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130353760635621685",
+        "in_reply_to_user_id": "1868562193484251136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129708051154547180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LengChamSayBye 想你了小晚安…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-16T07:42:05.000Z",
+        "description": "你们都是很可爱的乖宝宝  我也是💭\n黄推建政账号一律拒fo  \n05 |欧德尔 |不摄政 |不涉黄 |#病み垢 |严重精神焦虑",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 51,
+                "tag": "病み垢"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huozhehaoleiya",
+                "end": 23,
+                "expanded_url": "https://ngl.link/huozhehaoleiya",
+                "start": 0,
+                "url": "https://t.co/FF5OXzQeSW"
+              }
+            ]
+          }
+        },
+        "id": "1868562193484251136",
+        "is_identity_verified": false,
+        "location": "地府",
+        "most_recent_tweet_id": "2130382020933267928",
+        "name": "淩晨說晚安^",
+        "pinned_tweet_id": "2069502957314576634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868562193484251136/1770353080",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044662107904659456/-Qd1LT8I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 469,
+          "following_count": 187,
+          "like_count": 6399,
+          "listed_count": 0,
+          "media_count": 1002,
+          "tweet_count": 5410
+        },
+        "url": "https://t.co/FF5OXzQeSW",
+        "username": "LengChamSayBye",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-11T09:13:22.000Z",
+        "description": "😖纯社恐大鼠欢迎各位找我聊天，双相偶尔发癫🖐️😭🖐️\n💊+互fo欢迎\n本账号含有：💊｜负能量碎碎念｜丑画｜偶尔色色；不接受请左转\n全世界最好的宝宝 @QAQhuaq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 74,
+                "username": "QAQhuaq"
+              }
+            ]
+          }
+        },
+        "id": "1833795907470704640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130365347396194741",
+        "name": "软鼠",
+        "pinned_tweet_id": "2012454215260733710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1833795907470704640/1794420637",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2021277904718659584/8sN9IxiK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 502,
+          "following_count": 135,
+          "like_count": 1602,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "lynn_m57596",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
